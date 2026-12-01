@@ -1,3 +1,5 @@
+> **Moved.** This code now lives in [Open-FPV-Timer/oft](https://github.com/Open-FPV-Timer/oft/tree/main/nodes/c5), with its history. This repo is archived and no longer updated. Firmware downloads: [oft.reconfpv.com](https://oft.reconfpv.com/).
+
 # Widscan58
 
 **A 5.8 GHz FPV channel scanner made from an ESP32-C5.**
